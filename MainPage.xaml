@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppLoginDSM04A.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <Grid HeightRequest="100">
+                <Ellipse>
+                    <Ellipse.Fill>
+                        <LinearGradientBrush>
+                            <GradientStop Color="Blue" Offset="0.0" />
+                            <GradientStop Color="Aqua" Offset="1.0" />
+                        </LinearGradientBrush>
+                    </Ellipse.Fill>
+                </Ellipse>
+                <Label Text="Bienvenido a la APP"
+                       FontSize="25"
+                       TextColor="White"
+                       FontAttributes="Bold"
+                       Margin="20"
+                       HorizontalOptions="Center"
+                       VerticalTextAlignment="Start"/>
+            </Grid>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Email Address" FontSize="12" TextColor="Gray"/>
+                <Border Stroke="LightGray" StrokeThickness="1" Padding="10,0">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="emailEntry" 
+                           Placeholder="example@gmail.com"
+                           FontSize="14" 
+                           TextColor="Black" 
+                           Keyboard="Email"/>
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Password" FontSize="12" TextColor="Gray"/>
+                <Border Stroke="LightGray" StrokeThickness="1" Padding="10,0">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="12"/>
+                    </Border.StrokeShape>
+                    <Entry x:Name="passEntry" 
+                           Placeholder="********" 
+                           FontSize="14" 
+                           TextColor="Black" 
+                           IsPassword="True"/>
+                </Border>
+            </VerticalStackLayout>
+
+            <Button Text="Login" 
+                    x:Name="BtnLogin" 
+                    Clicked="BtnLogin_Clicked"
+                    Margin="0,10,0,0"/>
+
+            <Grid HorizontalOptions="Center" Margin="0,10">
+                <Label Text="¿No tienes cuenta? Regístrate aquí"
+                       TextColor="Blue"
+                       FontAttributes="Italic"
+                       HorizontalTextAlignment="Center">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="TapGestureRecognizer_Tapped"/>
+                    </Label.GestureRecognizers>
+                </Label>
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
